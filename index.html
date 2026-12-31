@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090711"><title>FF PROFILE TRACKER</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="glow a"></div><div class="glow b"></div>
+<main class="shell">
+<header><a class="brand" href="#"><span class="mark">FF</span> FF PROFILE <b>TRACKER</b></a><span class="live">● UID LOOKUP</span></header>
+<section class="hero"><p class="eyebrow">FREE FIRE PLAYER INTELLIGENCE</p><h1>PLAYER <em>PROFILE</em><br>LOOKUP</h1><p class="sub">Search a UID to view publicly available player profile information.</p>
+<form id="lookup"><label for="uid">PLAYER UID</label><div class="search"><input id="uid" inputmode="numeric" maxlength="15" value="12022250" placeholder="Enter player UID" required><select id="region" aria-label="Server"><option value="IND">INDIA</option><option value="SG">SINGAPORE</option><option value="BR">BRAZIL</option><option value="ID">INDONESIA</option><option value="US">USA</option></select><button id="go">SEARCH ↗</button></div><small>Test UID: 12022250 · India</small></form></section>
+<div id="status" class="status" role="status">Enter a UID and press SEARCH.</div>
+<section id="result" hidden>
+<div class="profile panel"><div class="profile-head"><div class="avatar" id="avatar">FF</div><div class="identity"><small>PLAYER PROFILE</small><h2 id="name">—</h2><p>UID <strong id="playerId">—</strong> <button id="copy" type="button">COPY</button></p></div><div class="level"><small>LEVEL</small><strong id="level">—</strong></div></div>
+<div class="stats"><div><small>LIKES</small><b id="likes">—</b></div><div><small>BR RANK POINTS</small><b id="brRank">—</b></div><div><small>CS RANK POINTS</small><b id="csRank">—</b></div><div><small>REGION</small><b id="playerRegion">—</b></div></div></div>
+<h3 class="section">GUILD / CLAN</h3><div class="grid"><article><small>GUILD NAME</small><b id="guild">—</b></article><article><small>GUILD LEVEL</small><b id="guildLevel">—</b></article><article><small>MEMBERS</small><b id="guildMembers">—</b></article><article><small>GUILD ID</small><b id="guildId">—</b></article></div>
+<h3 class="section">ACCOUNT DETAILS</h3><div class="grid"><article><small>ACCOUNT CREATED</small><b id="created">—</b></article><article><small>LAST LOGIN</small><b id="lastLogin">—</b></article><article><small>EXPERIENCE</small><b id="exp">—</b></article><article><small>SEASON</small><b id="season">—</b></article><article><small>AVATAR ID</small><b id="avatarId">—</b></article><article><small>BANNER ID</small><b id="banner">—</b></article></div>
+<h3 class="section">PROFILE / SOCIAL</h3><div class="grid"><article><small>TITLE ID</small><b id="title">—</b></article><article><small>CREDIT SCORE</small><b id="credit">—</b></article><article class="wide"><small>SIGNATURE</small><b id="signature">—</b></article></div>
+<p class="note" id="note">Only fields returned by the community data source are shown. Missing values may not be publicly available.</p>
+</section>
+<footer>Independent community project · Not affiliated with or endorsed by Garena.</footer>
+</main><script src="/app.js"></script>
+</body></html>
